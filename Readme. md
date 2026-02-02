@@ -1,0 +1,9 @@
+| Endpoint              | Method | Description           |
+| --------------------- | ------ | --------------------- |
+| `/api/products/`      | GET    | List all products     |
+| `/api/products/`      | POST   | Create a new product  |
+| `/api/products/<id>/` | PUT    | Update a product      |
+| `/api/products/<id>/` | DELETE | Delete a product      |
+| `/api/dashboard/`     | GET    | Get dashboard metrics |
+| `/api/auth/register/` | POST   | Register user         |
+| `/api/auth/login/`    | POST   | Login user (JWT)      |
